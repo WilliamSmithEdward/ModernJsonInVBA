@@ -10,7 +10,7 @@ pyopenvba==6.6.0 \
     # via
     #   -r ci.in
     #   pyvbaanalysis
-pyvbaanalysis==3.0.3 \
-    --hash=sha256:3c0098bb6c3e6f1257d8080038cca4c36c2a54976f0e4d6cbc54914e993752d3 \
-    --hash=sha256:eea2b828ca2163ee461e3476dae2276fe410b09bafe3a7a9b3870edf52f91812
+pyvbaanalysis==3.0.5 \
+    --hash=sha256:434a9ee821561f7fdf05899a8034d17f643a81097139f6503a3a262cb2ba8dce \
+    --hash=sha256:cde981b1788d5eda627b319a265f8f54efbdda7df4b9e3b655beaf642b01534f
     # via -r ci.in
