@@ -5739,7 +5739,6 @@ Private Sub Excel_ListObjectUpsertData( _
         Excel_ClearOrphanedHeaderOnly lo, newCols, oldCols
     End If
 
-CleanExit:
     Application.StatusBar = statusBarOld
     Application.Calculation = calcOld
     Application.EnableEvents = eventsOld
