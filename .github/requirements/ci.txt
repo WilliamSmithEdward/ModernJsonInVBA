@@ -4,13 +4,13 @@ defusedxml==0.7.1 \
     --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
     --hash=sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61
     # via pyvbaanalysis
-pyopenvba==6.6.1 \
-    --hash=sha256:286b2a0bac3440f5abe6807fa2b3fe0d917cf71ebbff7dec79252e32f314e2b5 \
-    --hash=sha256:389e438a2075809e48d063a8e738308b210df0296b4aa1eacf97b10bbb9797fc
+pyopenvba==6.6.3 \
+    --hash=sha256:191a63384ccdc09ba9969dec479f5f669069d9bc1c0d03b9f7a1d3bc12b570d2 \
+    --hash=sha256:4747c87ef7112413bf77a5ad17d8b5f4dbee10114c6e9e982fbf9e77e0835603
     # via
     #   -r ci.in
     #   pyvbaanalysis
-pyvbaanalysis==3.0.5 \
-    --hash=sha256:434a9ee821561f7fdf05899a8034d17f643a81097139f6503a3a262cb2ba8dce \
-    --hash=sha256:cde981b1788d5eda627b319a265f8f54efbdda7df4b9e3b655beaf642b01534f
+pyvbaanalysis==3.1.0 \
+    --hash=sha256:26bb4c12897d964ab81811a39e4eea8264cb045742bed2cc90f6769bda3085d5 \
+    --hash=sha256:efab628024f70e8491742191d20fdec413151a93196d2fe693625239184b8db3
     # via -r ci.in
